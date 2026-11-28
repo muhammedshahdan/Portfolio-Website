@@ -5,56 +5,291 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Muhammed Shahdan — AI Generalist, Developer, and Student exploring generative AI, automation, and open source."
+      content="Muhammed Shahdan — AI Generalist, Developer, and Student exploring generative AI, automation, Linux, and open source."
     />
-    <meta name="theme-color" content="#100b18" />
-    <title>Muhammed Shahdan | AI Generalist, Developer &amp; Student</title>
+    <meta name="theme-color" content="#0b0911" />
+    <title>Muhammed Shahdan — AI Generalist, Developer, Student</title>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header>
-      <nav aria-label="Main navigation">
-        <a href="#hero" aria-label="Muhammed Shahdan, home">MS</a>
-        <ul>
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient__particle ambient__particle--one"></span>
+      <span class="ambient__particle ambient__particle--two"></span>
+      <span class="ambient__particle ambient__particle--three"></span>
+    </div>
+    <div class="pointer-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav-shell page-shell" aria-label="Main navigation">
+        <a class="brand" href="#hero" aria-label="Muhammed Shahdan, home">
+          <span class="brand__prompt" aria-hidden="true">~/</span>
+          <span>shahdan<span class="brand__period">.</span></span>
+        </a>
+        <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
+        <a class="nav-cta" href="#contact">
+          Let’s talk
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M4 12 12 4M5 4h7v7" />
+          </svg>
+        </a>
       </nav>
     </header>
+
     <main id="main">
-      <section id="hero" aria-labelledby="hero-title">
-        <p>AI Generalist | Developer | Student</p>
-        <h1 id="hero-title">Muhammed Shahdan</h1>
-        <p>
-          I build projects, experiment with AI tools, and explore software
-          development.
-        </p>
-        <a href="#projects">Explore projects</a>
-        <a href="#contact">Get in touch</a>
+      <section class="hero page-shell" id="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__mark">01</span> / WHO AM I</p>
+          <h1 id="hero-title">Muhammed <span>Shahdan</span></h1>
+          <p class="hero__role">AI Generalist <span>|</span> Developer <span>|</span> Student</p>
+          <p class="hero__intro">
+            Curious about what we can make with code and AI. I learn by building,
+            experimenting, and exploring ideas in software.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">
+              Explore projects
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 8h10M8 3l5 5-5 5" />
+              </svg>
+            </a>
+            <a class="button button--quiet" href="#contact">
+              Contact me
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 12 12 4M5 4h7v7" />
+              </svg>
+            </a>
+          </div>
+          <a class="hero__scroll" href="#about">
+            <span class="hero__scroll-line" aria-hidden="true"></span>
+            Scroll to explore
+          </a>
+        </div>
+
+        <figure class="terminal-window">
+          <figcaption class="terminal-window__bar">
+            <span class="terminal-window__lights" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="terminal-window__title">shahdan@portfolio: ~</span>
+            <span class="terminal-window__menu" aria-hidden="true">•••</span>
+          </figcaption>
+          <div class="terminal-window__body">
+            <p class="terminal-line"><span aria-hidden="true">$</span> whoami</p>
+            <p class="terminal-output">
+              <span
+                class="terminal-output__typed"
+                id="terminal-output"
+                data-text="Muhammed Shahdan"
+                aria-hidden="true"
+                >Muhammed Shahdan</span
+              ><span class="sr-only">Muhammed Shahdan</span><span
+                class="terminal-cursor"
+                aria-hidden="true"
+              ></span>
+            </p>
+            <p class="terminal-line terminal-line--spaced">
+              <span aria-hidden="true">$</span> echo $ROLE
+            </p>
+            <p class="terminal-output terminal-output--muted">
+              AI Generalist · Developer · Student
+            </p>
+            <p class="terminal-line terminal-line--spaced">
+              <span aria-hidden="true">$</span> ls ~/interests
+            </p>
+            <div class="terminal-tags" aria-label="Interests">
+              <span>generative-ai/</span>
+              <span>automation/</span>
+              <span>open-source/</span>
+            </div>
+            <p class="terminal-line terminal-line--prompt">
+              <span aria-hidden="true">$</span>
+              <span class="terminal-cursor terminal-cursor--prompt" aria-hidden="true"></span>
+            </p>
+          </div>
+          <div class="terminal-window__status">
+            <span><span class="status-dot" aria-hidden="true"></span> Session ready</span>
+            <span>UTF-8&nbsp; · &nbsp;zsh</span>
+          </div>
+        </figure>
+        <span class="hero__decoration" aria-hidden="true">MS<span>.</span></span>
       </section>
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About</h2>
-        <p>
-          I’m interested in generative and agentic AI, automation, Python, Java,
-          Linux, and open-source software.
-        </p>
+
+      <section class="section page-shell reveal" id="about" aria-labelledby="about-title">
+        <div class="section__heading">
+          <p class="eyebrow"><span class="eyebrow__mark">02</span> / A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Curiosity is my <span>starting point.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="about-copy__lead">
+              I’m a student and developer finding my way through a fast-moving
+              world of technology.
+            </p>
+            <p>
+              I learn by trying things out: writing code, exploring new tools,
+              and following questions until they turn into something I
+              understand a little better.
+            </p>
+            <p>
+              These days, I’m especially interested in generative and agentic
+              AI, automation, and the open-source ideas and Linux systems that
+              make experimentation possible.
+            </p>
+          </div>
+          <aside class="about-note" aria-label="Current interests">
+            <div class="about-note__top">
+              <span class="about-note__icon" aria-hidden="true">✳</span>
+              <span>CURIOUS BY DEFAULT</span>
+            </div>
+            <p>Following questions.<br />Making things. <em>Learning always.</em></p>
+            <div class="about-note__tags" aria-label="Areas of interest">
+              <span>AI</span>
+              <span>Automation</span>
+              <span>Linux</span>
+              <span>Open source</span>
+            </div>
+            <span class="about-note__watermark" aria-hidden="true">?</span>
+          </aside>
+        </div>
       </section>
-      <section id="skills" aria-labelledby="skills-title">
-        <h2 id="skills-title">Skills</h2>
-        <p>My tools and areas of exploration.</p>
+
+      <section class="section section--skills page-shell reveal" id="skills" aria-labelledby="skills-title">
+        <div class="section__heading section__heading--split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__mark">03</span> / TOOLS & TOPICS</p>
+            <h2 id="skills-title">Things I’m <span>exploring.</span></h2>
+          </div>
+          <p class="section__aside">
+            A growing toolkit, shaped by curiosity and plenty of practice.
+          </p>
+        </div>
+        <div class="skills-terminal">
+          <div class="skills-terminal__bar">
+            <div class="skills-terminal__path">
+              <span aria-hidden="true">~/</span> skills
+            </div>
+            <span class="skills-terminal__label">AREAS OF INTEREST</span>
+          </div>
+          <div class="skills-terminal__body">
+            <p class="terminal-line">
+              <span aria-hidden="true">➜</span> ls -1 ~/skills
+            </p>
+            <ul class="skills-list" id="skills-list" aria-label="Skills and interests">
+              <li>Python</li>
+              <li>Java</li>
+              <li>Object-oriented programming</li>
+              <li>Generative AI</li>
+              <li>Agentic AI</li>
+              <li>Prompt engineering</li>
+              <li>Context engineering</li>
+              <li>Linux and open source</li>
+              <li>Touch typing</li>
+            </ul>
+            <p class="skills-terminal__prompt">
+              <span aria-hidden="true">➜</span>
+              <span class="terminal-cursor terminal-cursor--prompt" aria-hidden="true"></span>
+              <span class="sr-only">End of skills list.</span>
+            </p>
+          </div>
+          <div class="skills-terminal__footer">
+            <span><span class="status-dot" aria-hidden="true"></span> 9 entries</span>
+            <span>nothing is final — keep learning</span>
+          </div>
+        </div>
       </section>
-      <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
-        <p>Coming soon.</p>
+
+      <section class="section page-shell reveal" id="projects" aria-labelledby="projects-title">
+        <div class="section__heading section__heading--split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__mark">04</span> / SELECTED WORK</p>
+            <h2 id="projects-title">Projects <span>& experiments.</span></h2>
+          </div>
+          <p class="section__aside">
+            A home for the things I make, once they’re ready to share.
+          </p>
+        </div>
+        <div class="projects-card">
+          <div class="projects-card__copy">
+            <span class="projects-card__badge">
+              <span aria-hidden="true">✳</span> COMING SOON
+            </span>
+            <h3>Good things take<br /><em>a little tinkering.</em></h3>
+            <p>
+              A selection of projects will appear here when they’re ready to
+              share.
+            </p>
+            <span class="projects-card__note">No projects published yet</span>
+          </div>
+          <div class="projects-card__visual" aria-hidden="true">
+            <div class="project-orbit project-orbit--outer"></div>
+            <div class="project-orbit project-orbit--inner"></div>
+            <div class="project-orbit__core"><span>?</span></div>
+            <span class="project-orbit__label project-orbit__label--top">IDEA_01</span>
+            <span class="project-orbit__label project-orbit__label--bottom">STAY CURIOUS</span>
+            <span class="project-orbit__spark project-orbit__spark--one"></span>
+            <span class="project-orbit__spark project-orbit__spark--two"></span>
+          </div>
+        </div>
       </section>
-      <section id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p>Contact links will be added soon.</p>
+
+      <section class="section section--contact page-shell reveal" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div class="contact-panel__intro">
+            <p class="eyebrow"><span class="eyebrow__mark">05</span> / THE NEXT STEP</p>
+            <h2 id="contact-title">Let’s make room<br />for <span>what’s next.</span></h2>
+            <p>
+              Contact destinations are placeholders for now. They’re clearly
+              marked so you can swap in your preferred links later.
+            </p>
+          </div>
+          <div class="contact-links" aria-label="Placeholder contact destinations">
+            <a class="contact-link" href="https://example.com/replace-with-github-profile">
+              <span class="contact-link__icon" aria-hidden="true">⌘</span>
+              <span class="contact-link__text">
+                <span>GitHub</span>
+                <span class="contact-link__placeholder">Replace with profile URL</span>
+              </span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 12 12 4M5 4h7v7" />
+              </svg>
+            </a>
+            <a class="contact-link" href="https://example.com/replace-with-linkedin-profile">
+              <span class="contact-link__icon" aria-hidden="true">in</span>
+              <span class="contact-link__text">
+                <span>LinkedIn</span>
+                <span class="contact-link__placeholder">Replace with profile URL</span>
+              </span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 12 12 4M5 4h7v7" />
+              </svg>
+            </a>
+            <a class="contact-link" href="mailto:replace-with-your-email@example.com">
+              <span class="contact-link__icon" aria-hidden="true">✉</span>
+              <span class="contact-link__text">
+                <span>Email</span>
+                <span class="contact-link__placeholder">Replace with email address</span>
+              </span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 12 12 4M5 4h7v7" />
+              </svg>
+            </a>
+          </div>
+          <span class="contact-panel__glow" aria-hidden="true"></span>
+        </div>
       </section>
     </main>
-    <footer>
+
+    <footer class="site-footer page-shell">
+      <a class="brand brand--footer" href="#hero" aria-label="Back to top">
+        <span class="brand__prompt" aria-hidden="true">~/</span>
+        <span>shahdan<span class="brand__period">.</span></span>
+      </a>
+      <p>Made with curiosity <span aria-hidden="true">✳</span></p>
       <p>&copy; <span id="current-year">2026</span> Muhammed Shahdan</p>
     </footer>
     <script type="module" src="/src/main.ts"></script>
