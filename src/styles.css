@@ -1121,6 +1121,11 @@ main,
   font-size: 0.83rem;
 }
 
+.contact-link__brand-icon {
+  width: 19px;
+  height: 19px;
+}
+
 .contact-link__text {
   display: grid;
   min-width: 0;
@@ -1129,7 +1134,7 @@ main,
   font-weight: 550;
 }
 
-.contact-link__placeholder {
+.contact-link__detail {
   overflow: hidden;
   color: #92889b;
   font-size: 0.64rem;
